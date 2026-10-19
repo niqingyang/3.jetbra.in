@@ -15,4 +15,4 @@
 
 3. 如访问 [3.jetbra.in](https://3.jetbra.in) 一样使用即可
 
-![index.html](img/index.png)
+![index.html](images/index.png)
